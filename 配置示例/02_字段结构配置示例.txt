@@ -1,0 +1,6 @@
+﻿图层|字段名|字段别名|字段类型|长度|是否必填
+MAIN_LAYER|FEATURE_ID|要素编号|String|20|是
+MAIN_LAYER|CATEGORY_CODE|分类编码|String|10|是
+MAIN_LAYER|CATEGORY_NAME|分类名称|String|50|否
+MAIN_LAYER|AREA_M2|记录面积|Double||否
+*|STATUS|状态|String|20|否

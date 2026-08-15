@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.pytc
+*.log
+*.tmp
+*.lock
+*.gdb/
+*.sde
+*.mdb
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.zip
+检查结果/*
+!检查结果/请将检查结果输出到此文件夹.txt

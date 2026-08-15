@@ -1,0 +1,4 @@
+﻿图层|字段名|合法值|允许空值
+MAIN_LAYER|CATEGORY_CODE|A01,A02,B01,B02|否
+MAIN_LAYER|STATUS|有效,待复核|是
+*|FLAG|0,1|否
